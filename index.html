@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>lmvd_suite — Apps Android & Windows Portables</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero-banner">
+    <div class="banner-frame">
+      <img src="assets/banner.jpg" alt="lmvd_suite banner" class="banner-img" />
+    </div>
+    <div class="hero-bar">
+      <div class="hero-text">
+        <h1>lmvd_suite</h1>
+        <p>Colección de aplicaciones para <strong>Android</strong> y <strong>Windows Portable</strong>, listas para descargar y usar.</p>
+      </div>
+      <div class="hero-actions">
+        <a href="#apps" class="btn btn-primary">Ver aplicaciones</a>
+        <a href="https://github.com/lv073260-max" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="apps" class="container">
+    <section class="toolbar">
+      <div class="filters" role="group" aria-label="Filtrar por plataforma">
+        <button class="filter-btn active" data-filter="all">Todas</button>
+        <button class="filter-btn" data-filter="android">Android (.apk)</button>
+        <button class="filter-btn" data-filter="windows">Windows Portable</button>
+      </div>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="Buscar app..." aria-label="Buscar aplicación" />
+      </div>
+    </section>
+
+    <section id="appsGrid" class="apps-grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>lmvd_suite</strong> — Descargas directas desde tu PC o servidor.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
