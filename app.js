@@ -79,7 +79,7 @@ const APPS = [
     screenshots: [
       "assets/wifi-1.jpg"
     ],
-    file: "descargas/lmvd_wifi.rar"
+    file: "https://github.com/lv073260-max/lmvd_server/releases/tag/v.1.1.2"
   }
 ];
 
