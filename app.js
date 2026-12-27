@@ -80,6 +80,20 @@ const APPS = [
       "assets/wifi-1.jpg"
     ],
     file: "https://github.com/lv073260-max/lmvd_server/releases/tag/v.1.1.2"
+  },
+  {
+    name: "lmvd_DiskPartitioner",
+    platform: "windows",
+    version: "v1.0",
+    size: "Portable (.rar)",
+    icon: "💾",
+    color: "#ff9900",
+    description:
+      "La forma más fácil de crear particiones de disco en Windows. Selecciona tu disco o partición, pulsa en Reducir volumen, elige el tamaño en gigas (GB) que quieres conservar en la partición actual y crea tu nueva partición en el espacio libre al instante.",
+    screenshots: [
+      "assets/Sin título.png"
+    ],
+    file: "descargas/lmvd_DiskPartitioner.rar"
   }
 ];
 
